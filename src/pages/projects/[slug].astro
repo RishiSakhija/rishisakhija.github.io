@@ -134,15 +134,11 @@ function renderTimelineDot(state?: string) {
             status={project.status === 'In progress' ? 'live' : 'planned'} 
             label={project.status} 
           />
-          <Chip 
-            variant="status" 
-            status={project.status === 'In progress' ? 'in-progress' : 'planned'}
-          >{project.status}</Chip>
           {hasStatusNote && (
             <p class="project-header__status-note">{project.statusNote}</p>
           )}
         </div>
-        <h1 id="project-header-title" class="project-header__name">{project.name}</h1>
+        <div id="project-header-title" class="project-header__name">{project.name}</div>
         {hasTagline && (
           <p class="project-header__tagline">{project.tagline}</p>
         )}
