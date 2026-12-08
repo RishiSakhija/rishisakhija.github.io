@@ -112,7 +112,7 @@ Thanks,
     },
     {
       question: "Can I see your code?",
-      answer: "Yes. My repositories are on GitHub, and detailed case studies are being added to the Projects page."
+      answer: "Yes. My repositories are on GitHub, and each project has a case study on the Projects page."
     },
     {
       question: "Do you have a resume?",

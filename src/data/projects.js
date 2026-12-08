@@ -341,7 +341,7 @@ export const projects = [
       { title: 'Take an input', text: 'A YouTube lecture link or a PDF.' },
       { title: 'Generate with a model', text: 'A provider such as Gemini or Groq turns it into structured notes.' },
       { title: 'Add diagrams', text: 'Mermaid diagrams are generated automatically from the content.' },
-      { title: 'Cache the result', text: 'The output is stored by content, so repeat requests are instant.' },
+      { title: 'Cache the result', text: 'The output is stored by content, so the same input is never generated twice.' },
       { title: 'Shelve it', text: 'The notes appear in a bookshelf-style library with a handwritten-note look.', state: 'planned' }
     ],
     architecture: [

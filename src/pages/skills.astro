@@ -5,8 +5,10 @@ import SectionHeader from '../components/SectionHeader.astro';
 import Chip from '../components/Chip.astro';
 import StatusDot from '../components/StatusDot.astro';
 import { skillsData } from '../data/skills.js';
----
+import { projects } from '../data/projects.js';
 
+const projectNameMap = Object.fromEntries(projects.map(p => [p.slug, p.name]));
+---
 <BaseLayout title="Skills | Rishi Sakhija" description="Skills and tools of Rishi Sakhija: Python, Git, machine learning, prompt engineering, AI agents and workflow automation.">
 
   <!-- HEADER BAND -->
@@ -52,7 +54,7 @@ import { skillsData } from '../data/skills.js';
                       <div class="toolkit-skill__used">
                         {skill.usedIn.map((slug) => (
                           <a class="toolkit-skill__used-link" href={`/projects/${slug}`}>
-                            Used in: {slug.split('-').map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(' ')}
+                            Used in: {projectNameMap[slug] || slug}
                           </a>
                         ))}
                       </div>
@@ -77,7 +79,7 @@ import { skillsData } from '../data/skills.js';
           <div class="exploring-header">
             <StatusDot status="planned" label="PLANNED" />
           </div>
-          <p class="exploring-intro">Things I haven't worked with yet but plan to learn, mostly to grow my search engine project.</p>
+          <p class="exploring-intro">Things I haven't worked with yet but plan to learn, mostly for the Tech Intelligence Engine.</p>
           <div class="exploring-grid">
             {skillsData.exploring.map((skill) => (
               <article class="exploring-skill">

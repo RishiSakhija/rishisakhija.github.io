@@ -43,7 +43,6 @@ import { projects } from '../../data/projects.js';
               <div class="featured-row__content">
                 <div class="featured-row__header">
                   <StatusDot status={project.status === 'In progress' ? 'live' : 'planned'} label={project.status} />
-                  <Chip variant="status" status={project.status === 'In progress' ? 'in-progress' : 'planned'}>{project.status}</Chip>
                 </div>
                 <h2 class="featured-row__name">{project.name}</h2>
                 <p class="featured-row__plain">{project.plainWords}</p>

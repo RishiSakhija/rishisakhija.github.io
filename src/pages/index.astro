@@ -120,7 +120,7 @@ import { journeyData } from '../data/journey.js';
           <span class="whatido-row__number" aria-hidden="true">01</span>
           <div class="whatido-row__content">
             <h3 class="whatido-row__title">Build AI agents</h3>
-            <p class="whatido-row__desc">I design specialized AI agents, each with a clear job, and connect them so they work alone or as a team. My own system, Rishi-OS, runs seven scheduled agents and a manager agent that reviews their work.</p>
+            <p class="whatido-row__desc">I design specialized AI agents, each with a clear job, and connect them so they work alone or as a team. My own system, Rishi-OS, runs seven scheduled agents, including a CEO supervisor that reviews the team's work each week.</p>
           </div>
           <div class="whatido-row__tags">
             <Chip variant="tag">AI Agents</Chip>
@@ -167,7 +167,7 @@ import { journeyData } from '../data/journey.js';
               <div class="work-row__content">
                 <div class="work-row__header">
                   <h3 class="work-row__name">{project.name}</h3>
-                  <Chip variant="status" status={project.status === 'In progress' ? 'in-progress' : 'planned'}>{project.status}</Chip>
+                  <StatusDot status={project.status === 'In progress' ? 'live' : 'planned'} label={project.status} />
                 </div>
                 <p class="work-row__desc">{project.plainWords}</p>
                 <div class="work-row__tags">
