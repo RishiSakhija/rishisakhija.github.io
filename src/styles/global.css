@@ -811,3 +811,96 @@ h2.heading-gradient {
   -webkit-text-fill-color: transparent !important;
   filter: drop-shadow(0 0 28px rgba(77, 124, 255, 0.35)) !important;
 }
+
+/* ============================================================
+   FINAL POLISH — CSS REFINEMENTS
+   ============================================================ */
+
+/* Scroll & rendering */
+html {
+  color-scheme: dark;
+  scroll-padding-top: 110px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  scrollbar-width: thin;
+  scrollbar-color: #2A2F40 #050507;
+}
+
+html::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+html::-webkit-scrollbar-track {
+  background: #050507;
+}
+
+html::-webkit-scrollbar-thumb {
+  background: #2A2F40;
+  border-radius: 999px;
+}
+
+html::-webkit-scrollbar-thumb:hover {
+  background: #3A3F50;
+}
+
+/* Progressive typography */
+h1, h2, h3 {
+  text-wrap: balance;
+}
+
+p, li {
+  text-wrap: pretty;
+}
+
+/* Consistent interaction states - additive only */
+a, button, .btn, .card, .hud-card, .project-card, .featured-row, .work-row {
+  transition: color .2s ease, border-color .2s ease, box-shadow .2s ease, transform .2s ease, background-color .2s ease;
+}
+
+/* Focus visible for all interactive elements */
+a:focus-visible,
+button:focus-visible,
+.btn:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+[href]:focus-visible,
+[role="button"]:focus-visible {
+  outline: 2px solid var(--signal) !important;
+  outline-offset: 3px !important;
+}
+
+/* Text links in paragraphs */
+p a, li a {
+  text-underline-offset: 3px;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-decoration-color: var(--signal);
+  text-decoration-skip-ink: auto;
+}
+
+p a:hover, li a:hover {
+  text-decoration-thickness: 2px;
+}
+
+/* Touch targets on mobile */
+@media (max-width: 767px) {
+  nav a, .nav__link, .footer__link, .footer__contact-item,
+  .btn, .btn--secondary, .btn--primary, button {
+    min-height: 44px;
+  }
+}
+
+/* Respect prefers-reduced-motion everywhere */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

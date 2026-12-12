@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rishisakhija.github.io/sitemap.xml
