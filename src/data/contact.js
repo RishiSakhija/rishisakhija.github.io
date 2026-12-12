@@ -2,7 +2,7 @@ export const contactData = {
   email: "rishisakhija7@gmail.com",
   github: "https://github.com/RishiSakhija",
   linkedin: "https://www.linkedin.com/in/rishisakhija",
-  resumeUrl: "",
+  resumeUrl: "/Rishi_Sakhija_Resume.pdf",
   bookingUrl: "",
 
   intents: [
@@ -116,7 +116,7 @@ Thanks,
     },
     {
       question: "Do you have a resume?",
-      answer: "A downloadable resume is coming soon. Until then, this site and my LinkedIn show my background."
+      answer: "Yes. You can view or download it from the Resume card above, and this site and my LinkedIn show the same background."
     }
   ]
 };
