@@ -21,6 +21,12 @@ export const skillsData = {
           description: "Where my code lives, and where this site is built and deployed.",
           level: null,
           usedIn: []
+        },
+        {
+          name: "Java, JavaScript, HTML and CSS (basic)",
+          description: "Enough to read, adjust and build simple tools and pages.",
+          level: null,
+          usedIn: []
         }
       ]
     },
@@ -57,6 +63,18 @@ export const skillsData = {
           description: "I'm exploring agent frameworks. My own system, Rishi-OS, deliberately avoids them: plain Python and one fixed workflow keep it cheap, predictable and easy to debug.",
           level: null,
           usedIn: []
+        },
+        {
+          name: "Scikit-learn, Pandas and NumPy",
+          description: "Cleaning text datasets and building and testing classification models, using tokenization and TF-IDF features.",
+          level: null,
+          usedIn: []
+        },
+        {
+          name: "Local models with Ollama",
+          description: "Running language models on my own machine, which is also the last-resort fallback in Rishi-OS.",
+          level: null,
+          usedIn: ["rishi-os"]
         }
       ]
     },
@@ -67,6 +85,30 @@ export const skillsData = {
         {
           name: "Workflow automation",
           description: "Turning repetitive tasks into simple, reliable workflows.",
+          level: null,
+          usedIn: ["rishi-os"]
+        }
+      ]
+    },
+    {
+      id: "tools-platforms",
+      label: "Tools and platforms",
+      skills: [
+        {
+          name: "GitHub Actions",
+          description: "Scheduling automated jobs and deploying this site.",
+          level: null,
+          usedIn: ["rishi-os"]
+        },
+        {
+          name: "Supabase and PostgreSQL",
+          description: "The database behind Rishi-OS.",
+          level: null,
+          usedIn: ["rishi-os"]
+        },
+        {
+          name: "Streamlit",
+          description: "The review dashboard for Rishi-OS.",
           level: null,
           usedIn: ["rishi-os"]
         }

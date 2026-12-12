@@ -8,6 +8,7 @@ import StatusDot from '../components/StatusDot.astro';
 import RSLogo from '../components/RSLogo.astro';
 import { aboutData } from '../data/about.js';
 import { hasResume } from '../utils/resume.js';
+import { achievements } from '../data/achievements.js';
 ---
 
 <BaseLayout title="About | Rishi Sakhija" description="Self-taught AI/ML builder and Computer Engineering diploma student focused on agents and automation.">
@@ -119,10 +120,30 @@ import { hasResume } from '../utils/resume.js';
     </div>
   </section>
 
-  <!-- 04 WHAT I'M LOOKING FOR -->
+  <!-- 04 ACHIEVEMENTS -->
+  <section class="section" aria-labelledby="achievements-title">
+    <div class="container">
+      <SectionHeader number="04" label="Recognition" title="Achievements" id="achievements-title" />
+
+      <div class="achievements-grid">
+        {achievements.map((item) => (
+          <article class="achievement-card reveal-target">
+            <HudCard>
+              <span class="achievement-card__year">{item.year}</span>
+              <h3 class="achievement-card__title">{item.title}</h3>
+              <span class="achievement-card__org">{item.org}</span>
+              <p class="achievement-card__text">{item.text}</p>
+            </HudCard>
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 WHAT I'M LOOKING FOR -->
   <section class="section" aria-labelledby="looking-title">
     <div class="container">
-      <SectionHeader number="04" label="Future" title="What I'm Looking For" id="looking-title" />
+      <SectionHeader number="05" label="Future" title="What I'm Looking For" id="looking-title" />
 
       <div class="looking-grid">
         {aboutData.looking.map(item => (
@@ -141,10 +162,10 @@ import { hasResume } from '../utils/resume.js';
     </div>
   </section>
 
-  <!-- 05 CURRENTLY LEARNING -->
+  <!-- 06 CURRENTLY LEARNING -->
   <section class="section" aria-labelledby="learning-title">
     <div class="container">
-      <SectionHeader number="05" label="Growth" title="Currently Learning" id="learning-title" />
+      <SectionHeader number="06" label="Growth" title="Currently Learning" id="learning-title" />
 
       <div class="learning-card reveal-target">
         <HudCard>
@@ -161,7 +182,7 @@ import { hasResume } from '../utils/resume.js';
   {aboutData.beyond.length > 0 && (
     <section class="section" aria-labelledby="beyond-title">
       <div class="container">
-        <SectionHeader number="06" label="Extra" title="Beyond the Code" id="beyond-title" />
+        <SectionHeader number="07" label="Extra" title="Beyond the Code" id="beyond-title" />
         <div class="beyond-grid">
           {aboutData.beyond.map(item => (
             <article class="reveal-target">
@@ -176,7 +197,7 @@ import { hasResume } from '../utils/resume.js';
   {aboutData.strengths.length > 0 && (
     <section class="section" aria-labelledby="strengths-title">
       <div class="container">
-        <SectionHeader number="07" label="Self" title="Strengths" id="strengths-title" />
+        <SectionHeader number="08" label="Self" title="Strengths" id="strengths-title" />
         <div class="strengths-chips reveal-target">
           <HudCard>
             <div class="strengths-chip-group">
@@ -765,5 +786,62 @@ import { hasResume } from '../utils/resume.js';
       transform: none;
       transition: none;
     }
+  }
+
+  /* ============================================================
+     04 ACHIEVEMENTS
+     ============================================================ */
+
+  .achievements-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--card-gap);
+  }
+
+  @media (min-width: 768px) {
+    .achievements-grid {
+      grid-template-columns: repeat(3, 1fr);
+    }
+  }
+
+  .achievement-card {
+    height: 100%;
+  }
+
+  .achievement-card__year {
+    font-family: var(--font-body);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--signal-soft);
+    margin-bottom: var(--space-3);
+    display: block;
+  }
+
+  .achievement-card__title {
+    font-family: var(--font-body);
+    font-weight: 700;
+    font-size: clamp(1.125rem, 2vw, 1.375rem);
+    line-height: 1.3;
+    color: var(--text);
+    margin-bottom: var(--space-2);
+  }
+
+  .achievement-card__org {
+    font-family: var(--font-body);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted-strong);
+    display: block;
+    margin-bottom: var(--space-3);
+  }
+
+  .achievement-card__text {
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--text-body);
   }
 </style>

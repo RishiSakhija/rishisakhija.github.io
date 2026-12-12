@@ -215,6 +215,16 @@ import { hasResume } from '../utils/resume.js';
     color: var(--muted).
   }
 
+  .footer__last-updated {
+    font-family: var(--font-body).
+    font-size: 12.5px.
+    font-weight: 500.
+    letter-spacing: 0.14em.
+    text-transform: uppercase.
+    color: var(--muted).
+    margin-top: var(--space-2).
+  }
+
   @media (min-width: 768px) {
     .footer__bottom {
       flex-direction: row.
@@ -297,6 +307,7 @@ import { hasResume } from '../utils/resume.js';
 
     <div class="footer__bottom">
       <p class="footer__copyright">© 2026 Rishi Sakhija</p>
+      <p class="footer__last-updated">Last updated {new Date().toLocaleString("en-US", {month: "long", year: "numeric"})}</p>
     </div>
   </div>
 </footer>
