@@ -2,6 +2,8 @@ export const contactData = {
   email: "rishisakhija7@gmail.com",
   github: "https://github.com/RishiSakhija",
   linkedin: "https://www.linkedin.com/in/rishisakhija",
+  instagram: "https://www.instagram.com/rishi_sakhija",
+  instagramHandle: "@rishi_sakhija",
   resumeUrl: "/Rishi_Sakhija_Resume.pdf",
   bookingUrl: "",
 
@@ -77,6 +79,13 @@ Thanks,
       bestFor: "Seeing my code and projects",
       icon: "github",
       action: { type: "link", label: "Open GitHub", href: "https://github.com/RishiSakhija" }
+    },
+    {
+      id: "instagram",
+      title: "Instagram",
+      bestFor: "My content, and what I'm building as I go",
+      icon: "instagram",
+      action: { type: "link", label: "Open Instagram", href: "https://www.instagram.com/rishi_sakhija" }
     }
   ],
 
